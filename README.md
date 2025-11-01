@@ -132,7 +132,7 @@ console.log(isValidEmail("Bro@fake.com"));
 ````````````````````````````````````````````````````
 
 
-23. Spread Operator = ... allows an iterable such as an array or string to be expanded into separate
+23. Spread Operator = ... allows an iterable, such as an array or string to be expanded into separate
     elements (unpacks the elements)
 ```````````````````````````````````````````````````````js
     let numbers = [1, 2, 3, 4, 5];
